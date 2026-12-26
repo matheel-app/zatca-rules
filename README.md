@@ -310,3 +310,5 @@ Explanations, titles and structure: [CC BY 4.0](https://creativecommons.org/lice
 Official rule texts and conditions are ZATCA's, from the ZATCA E-invoicing SDK 3.4.8. Not affiliated with ZATCA.
 
 Maintained by [Matheel](https://matheel.app/en), a ZATCA Phase 2 e-invoicing API. Corrections welcome via issues.
+
+Writing your own integration? [The full work list, and when a ready API is enough](https://matheel.app/en/zatca-build-vs-buy).
